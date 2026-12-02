@@ -1,0 +1,48 @@
+{
+  "title": "填写歌曲名",
+  "tonic": "1=G4 (示例，请按歌曲真实调式填写)",
+  "meter": "4/4",
+  "tempo_bpm": 70,
+  "emotional_core": "用一句具体命题写出情绪内核",
+  "sections": [
+    {
+      "name": "A1",
+      "allowed_finals": ["ian"],
+      "rhyme_lines": [1],
+      "lines": [
+        {
+          "id": "A1.01",
+          "text": "在这里填写一句歌词",
+          "segments": ["按完整词组", "切分"],
+          "semantic_role": "本句表达什么，为什么非这句不可",
+          "melody_relation": "与上句的动机关系；首句则写opening",
+          "entry": "弱起/强起/切分与拍点",
+          "breath": "句前/句后气口、休止时值",
+          "revision_note": "写明否决了什么不自然的措辞或节奏；没有则写首次构稿理由",
+          "slots": [
+            {
+              "char": "在",
+              "pinyin": "zai4",
+              "surface_tone": 4,
+              "pingze": "仄",
+              "notes": [{"pitch":"G4", "eighths":1}],
+              "stress": "normal"
+            }
+          ],
+          "checks": {
+            "meaning": "untested",
+            "word_choice": "untested",
+            "syntax": "untested",
+            "lexical_units": "untested",
+            "tone_fit": "untested",
+            "stress": "untested",
+            "rhyme": "untested",
+            "singability": "untested",
+            "musical_relation": "untested",
+            "originality": "untested"
+          }
+        }
+      ]
+    }
+  ]
+}

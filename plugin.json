@@ -1,0 +1,36 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Plugin owner"
+  },
+  "description": "用户原创中文词曲专用：根据完整历史要求，从旋律音高时值到字词音调平仄、韵脚、语义、句式及整体质量逐关验收，未通过必须返工。",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "category": "Productivity",
+        "defaultPrompt": [
+          "按我的完整强制规则写一首歌，每一句都验收后再继续。",
+          "用逐字质检规则检查这段歌词的韵脚、声调、词义和可唱性。",
+          "按之前 G0-G8 流程先定旋律和韵脚，再逐字配词。"
+        ],
+        "developerName": "Plugin owner",
+        "displayName": "中文词曲逐字逐音",
+        "longDescription": "在每次原创歌曲创作、改写、逐字配谱、押韵检查时，依据用户历史完整规则，按 G0-G8 强制执行，不许先凑全文再补检查。附可核验的词句质检卡、反例库与自动检查脚本。",
+        "shortDescription": "逐字逐音写歌与严格质检"
+      }
+    }
+  },
+  "keywords": [
+    "中文歌词",
+    "作曲",
+    "押韵",
+    "声调",
+    "平仄",
+    "旋律",
+    "逐字质检",
+    "Suno"
+  ],
+  "name": "zh-songcraft-strict",
+  "version": "1.0.0"
+}

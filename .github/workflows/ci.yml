@@ -1,0 +1,33 @@
+name: Validate skill package
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Unit tests
+        run: python3 -m unittest discover -s skills/lyric-composer-strict/tests -v
+      - name: Example audit
+        run: python3 skills/lyric-composer-strict/scripts/validate.py skills/lyric-composer-strict/examples/逐行质检卡样例.json
+      - name: Verify manifest and skill entry
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p = json.loads(Path('plugin.json').read_text(encoding='utf-8'))
+          assert p['name'] == 'zh-songcraft-strict'
+          assert p['$schema'] == 'https://agent-plugins.org/schemas/1.0.0/plugin.schema.json'
+          skill = Path('skills/lyric-composer-strict/SKILL.md').read_text(encoding='utf-8')
+          assert skill.startswith('---\n')
+          assert 'name: lyric-composer-strict' in skill
+          print('Manifest and skill entry: OK')
+          PY

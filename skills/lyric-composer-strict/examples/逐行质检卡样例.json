@@ -1,0 +1,24 @@
+{
+  "title":"质检表结构样例（非歌曲成品）",
+  "tonic":"1=G4",
+  "meter":"4/4",
+  "tempo_bpm":72,
+  "emotional_core":"仅演示声调、旋律和段落韵脚如何记录；pass只是编辑者填写，绝不意味着机器验证审美",
+  "sections":[{
+    "name":"A1","allowed_finals":["ian"],"rhyme_lines":[1,2],
+    "lines":[
+      {"id":"A1.01","text":"春水连天","segments":["春水","连天"],"semantic_role":"测试意象与语义，不作为正式创作","melody_relation":"opening","entry":"第1拍进入","breath":"尾字后休止四分音符","revision_note":"此句仅展示卡片结构与假设纸面谱，审美pass需要真人重新确认", "slots":[
+        {"char":"春","pinyin":"chun1","surface_tone":1,"pingze":"平","notes":[{"pitch":"G4","eighths":1}],"stress":"weak"},
+        {"char":"水","pinyin":"shui3","surface_tone":3,"pingze":"仄","notes":[{"pitch":"A4","eighths":1}],"stress":"normal"},
+        {"char":"连","pinyin":"lian2","surface_tone":2,"pingze":"平","notes":[{"pitch":"B4","eighths":1}],"stress":"normal"},
+        {"char":"天","pinyin":"tian1","surface_tone":1,"pingze":"平","notes":[{"pitch":"D5","eighths":3}],"stress":"strong"}
+      ],"checks":{"meaning":"pass","word_choice":"pass","syntax":"pass","lexical_units":"pass","tone_fit":"pass","stress":"pass","rhyme":"pass","singability":"pass","musical_relation":"pass","originality":"pass"}},
+      {"id":"A1.02","text":"暮色无边","segments":["暮色","无边"],"semantic_role":"测试第二句押同韵而非同音","melody_relation":"A'：复现起音但变尾","entry":"弱起","breath":"句后1八分休止","revision_note":"非成品，仅演示重复动机变尾与韵脚检测", "slots":[
+        {"char":"暮","pinyin":"mu4","surface_tone":4,"pingze":"仄","notes":[{"pitch":"G4","eighths":1}],"stress":"weak"},
+        {"char":"色","pinyin":"se4","surface_tone":4,"pingze":"仄","notes":[{"pitch":"A4","eighths":1}],"stress":"normal"},
+        {"char":"无","pinyin":"wu2","surface_tone":2,"pingze":"平","notes":[{"pitch":"C5","eighths":1}],"stress":"normal"},
+        {"char":"边","pinyin":"bian1","surface_tone":1,"pingze":"平","notes":[{"pitch":"G4","eighths":3}],"stress":"strong"}
+      ],"checks":{"meaning":"pass","word_choice":"pass","syntax":"pass","lexical_units":"pass","tone_fit":"pass","stress":"pass","rhyme":"pass","singability":"pass","musical_relation":"pass","originality":"pass"}}
+    ]
+  }]
+}

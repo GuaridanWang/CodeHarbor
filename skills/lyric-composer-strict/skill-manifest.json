@@ -1,0 +1,15 @@
+{
+  "name": "lyric-composer-strict",
+  "display_name": "中文词曲逐字逐音强制执行",
+  "version": "1.0.0",
+  "language": "zh-CN",
+  "category": "songwriting",
+  "entrypoint": "SKILL.md",
+  "mode": "agent-skill",
+  "requires_manual_review": true,
+  "automatic_checks": ["syllable-map", "rhyme-finals", "same-sound-rhyme", "note-duration", "tone-and-pingze-field", "line-manual-check-state", "suno-prompt-character-count"],
+  "not_automatically_verified": ["melodic-beauty", "semantic-originality", "actual-vocal-performance", "pinyin-lexicon-correctness"],
+  "suno_free_tier_safe": true,
+  "scope": "original Chinese lyric and melody creation; adaptation requires user-specified constraints",
+  "installation_status": "packaged-not-installed"
+}
